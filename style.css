@@ -33,14 +33,14 @@ margin-top: -5;
 }
 
 .p{
-color: brown;
+color: rgb(255, 0, 0);
 text-align: center;
 font-size: 200%;
 margin-top: 20%;
 }
 
 .p1{
-color: brown;
+color: rgb(255, 0, 0);
 text-align: center;
 font-size: 150%;
 }
@@ -51,4 +51,10 @@ margin-left: 5%;
 
 .tilbake{
 margin-left: 40%;
+}
+
+.haha{
+width: 40%;
+height: 40%;
+margin-bottom
 }
