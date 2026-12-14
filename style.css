@@ -32,6 +32,23 @@ margin-left: 70%;
 margin-top: -5;
 }
 
-.p{}
+.p{
+color: brown;
+text-align: center;
+font-size: 200%;
+margin-top: 20%;
+}
 
-.p1{}
+.p1{
+color: brown;
+text-align: center;
+font-size: 150%;
+}
+
+.next{
+margin-left: 5%;
+}
+
+.tilbake{
+margin-left: 40%;
+}
