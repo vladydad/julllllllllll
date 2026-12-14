@@ -4,14 +4,25 @@ body {
     background-size: cover;
 }
 .h1{
-    color: rgb(255, 30, 0);
+    color: rgb(0, 0, 0);
     text-align: center;
     font-size: 30px
 }
 
 .neste{
-    width: 30%;
-    margin-top: 30%;
-    margin-left: 49%;
-    background-color: brown;
+margin-left: 47%;
+border: none;
+background-color: brown;
+margin-top: 20%;
+height: 100px;
+width: 100px;
+}
+
+.julebrus{
+    height: 30px;
+    width: 30px;
+}
+
+.deda_mrazi{
+    
 }
